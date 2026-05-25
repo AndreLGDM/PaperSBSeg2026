@@ -1,0 +1,96 @@
+[
+    {
+        "github_owner": "element-hq",
+        "github_repo": "element-android",
+        "vulnerabilities": [
+            "CVE-2025-27606",
+            "CVE-2021-40824",
+            "CVE-2024-26132",
+            "CVE-2024-26131"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-rust-sdk",
+        "vulnerabilities": [
+            "CVE-2025-48937",
+            "CVE-2022-39252",
+            "CVE-2024-34353",
+            "CVE-2025-66622",
+            "CVE-2024-40648",
+            "CVE-2025-53549",
+            "CVE-2024-52813",
+            "CVE-2025-59047"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "olm",
+        "vulnerabilities": [
+            "CVE-2024-45191",
+            "CVE-2024-45192",
+            "CVE-2021-44538",
+            "CVE-2021-34813",
+            "CVE-2024-45193"
+        ]
+    },
+    {
+        "github_owner": "element-hq",
+        "github_repo": "element-ios",
+        "vulnerabilities": [
+            "CVE-2022-41904"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-ios-sdk",
+        "vulnerabilities": [
+            "CVE-2022-39255",
+            "CVE-2022-39257"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "vodozemac",
+        "vulnerabilities": [
+            "CVE-2024-34063",
+            "CVE-2024-40640"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "vulnerabilities": [
+            "CVE-2025-11538",
+            "CVE-2025-9162",
+            "CVE-2025-7365",
+            "CVE-2024-1722",
+            "CVE-2024-4629",
+            "CVE-2025-0604",
+            "CVE-2025-10044",
+            "CVE-2025-7784",
+            "CVE-2024-10973",
+            "CVE-2021-3754",
+            "CVE-2025-1391",
+            "CVE-2024-7341",
+            "CVE-2024-8883",
+            "CVE-2024-10451",
+            "CVE-2025-10939",
+            "CVE-2025-3910",
+            "CVE-2025-3501",
+            "CVE-2024-11736",
+            "CVE-2024-11734",
+            "CVE-2024-9666",
+            "CVE-2025-11419",
+            "CVE-2025-13467",
+            "CVE-2024-10492",
+            "CVE-2024-3656",
+            "CVE-2024-5967",
+            "CVE-2024-10039",
+            "CVE-2024-10270",
+            "CVE-2024-8698",
+            "CVE-2024-7318",
+            "CVE-2025-8419"
+        ]
+    }
+]

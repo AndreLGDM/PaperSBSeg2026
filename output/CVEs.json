@@ -1,0 +1,28 @@
+[
+    {
+        "github_owner": "element-hq",
+        "github_repo": "element-android",
+        "vulnerabilities": [
+            "CVE-2025-27606"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-rust-sdk",
+        "vulnerabilities": [
+            "CVE-2025-66622",
+            "CVE-2022-39252"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "olm",
+        "vulnerabilities": [
+            "CVE-2024-45191",
+            "CVE-2024-45192",
+            "CVE-2021-44538",
+            "CVE-2021-34813",
+            "CVE-2024-45193"
+        ]
+    }
+]

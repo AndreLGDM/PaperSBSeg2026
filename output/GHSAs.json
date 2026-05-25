@@ -1,0 +1,230 @@
+[
+    {
+        "github_owner": "element-hq",
+        "github_repo": "element-android",
+        "advisories": [
+            {
+                "ghsa_id": "GHSA-632v-9pm3-m8ch",
+                "cve_id": "CVE-2025-27606"
+            },
+            {
+                "ghsa_id": "GHSA-8wj9-cx7h-pvm4",
+                "cve_id": "CVE-2024-26132"
+            },
+            {
+                "ghsa_id": "GHSA-j6pr-fpc8-q9vm",
+                "cve_id": "CVE-2024-26131"
+            },
+            {
+                "ghsa_id": "GHSA-p2m5-74vh-pj57",
+                "cve_id": "CVE-2021-40824"
+            }
+        ]
+    },
+    {
+        "github_owner": "element-hq",
+        "github_repo": "element-ios",
+        "advisories": [
+            {
+                "ghsa_id": "GHSA-fm8m-99j7-323g",
+                "cve_id": "CVE-2022-41904"
+            }
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-ios-sdk",
+        "advisories": [
+            {
+                "ghsa_id": "GHSA-qxr3-5jmq-xcf4",
+                "cve_id": "CVE-2022-39257"
+            },
+            {
+                "ghsa_id": "GHSA-hw6g-j8v6-9hcm",
+                "cve_id": "CVE-2022-39255"
+            },
+            {
+                "ghsa_id": "GHSA-fxvm-7vhj-wj98",
+                "cve_id": null
+            }
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-rust-sdk",
+        "advisories": [
+            {
+                "ghsa_id": "GHSA-jj6p-3m75-g2p3",
+                "cve_id": "CVE-2025-66622"
+            },
+            {
+                "ghsa_id": "GHSA-qhj8-q5r6-8q6j",
+                "cve_id": "CVE-2025-59047"
+            },
+            {
+                "ghsa_id": "GHSA-275g-g844-73jh",
+                "cve_id": "CVE-2025-53549"
+            },
+            {
+                "ghsa_id": "GHSA-x958-rvg6-956w",
+                "cve_id": "CVE-2025-48937"
+            },
+            {
+                "ghsa_id": "GHSA-r5vf-wf4h-82gg",
+                "cve_id": "CVE-2024-52813"
+            },
+            {
+                "ghsa_id": "GHSA-4qg4-cvh2-crgg",
+                "cve_id": "CVE-2024-40648"
+            },
+            {
+                "ghsa_id": "GHSA-9ggc-845v-gcgv",
+                "cve_id": "CVE-2024-34353"
+            },
+            {
+                "ghsa_id": "GHSA-vp68-2wrm-69qm",
+                "cve_id": "CVE-2022-39252"
+            }
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "vodozemac",
+        "advisories": [
+            {
+                "ghsa_id": "GHSA-j8cm-g7r6-hfpq",
+                "cve_id": "CVE-2024-40640"
+            },
+            {
+                "ghsa_id": "GHSA-c3hm-hxwf-g5c6",
+                "cve_id": "CVE-2024-34063"
+            }
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "advisories": [
+            {
+                "ghsa_id": "GHSA-4hx9-48xh-5mxr",
+                "cve_id": "CVE-2025-13467"
+            },
+            {
+                "ghsa_id": "GHSA-j4vq-q93m-4683",
+                "cve_id": "CVE-2025-11538"
+            },
+            {
+                "ghsa_id": "GHSA-vjr8-56p3-fmqq",
+                "cve_id": "CVE-2025-10939"
+            },
+            {
+                "ghsa_id": "GHSA-q8hq-4h99-fj7x",
+                "cve_id": "CVE-2025-11419"
+            },
+            {
+                "ghsa_id": "GHSA-8hxp-qmph-w5gq",
+                "cve_id": "CVE-2025-9162"
+            },
+            {
+                "ghsa_id": "GHSA-27gc-wj6x-9w55",
+                "cve_id": "CVE-2025-10044"
+            },
+            {
+                "ghsa_id": "GHSA-m4j5-5x4r-2xp9",
+                "cve_id": "CVE-2025-8419"
+            },
+            {
+                "ghsa_id": "GHSA-27gp-8389-hm4w",
+                "cve_id": "CVE-2025-7784"
+            },
+            {
+                "ghsa_id": "GHSA-xhpr-465j-7p9q",
+                "cve_id": "CVE-2025-7365"
+            },
+            {
+                "ghsa_id": "GHSA-5jfq-x6xp-7rw2",
+                "cve_id": "CVE-2025-3910"
+            },
+            {
+                "ghsa_id": "GHSA-hw58-3793-42gg",
+                "cve_id": "CVE-2025-3501"
+            },
+            {
+                "ghsa_id": "GHSA-gvgg-2r3r-53x7",
+                "cve_id": "CVE-2025-1391"
+            },
+            {
+                "ghsa_id": "GHSA-2p82-5wwr-43cw",
+                "cve_id": "CVE-2025-0604"
+            },
+            {
+                "ghsa_id": "GHSA-g6qq-c9f9-2772",
+                "cve_id": "CVE-2024-10973"
+            },
+            {
+                "ghsa_id": "GHSA-f4v7-3mww-9gc2",
+                "cve_id": "CVE-2024-11736"
+            },
+            {
+                "ghsa_id": "GHSA-w3g8-r9gw-qrh8",
+                "cve_id": "CVE-2024-11734"
+            },
+            {
+                "ghsa_id": "GHSA-93ww-43rr-79v3",
+                "cve_id": "CVE-2024-10039"
+            },
+            {
+                "ghsa_id": "GHSA-jgwc-jh89-rpgq",
+                "cve_id": "CVE-2024-9666"
+            },
+            {
+                "ghsa_id": "GHSA-5545-r4hg-rj4m",
+                "cve_id": "CVE-2024-10492"
+            },
+            {
+                "ghsa_id": "GHSA-wq8x-cg39-8mrr",
+                "cve_id": "CVE-2024-10270"
+            },
+            {
+                "ghsa_id": "GHSA-v7gv-xpgf-6395",
+                "cve_id": "CVE-2024-10451"
+            },
+            {
+                "ghsa_id": "GHSA-xmmm-jw76-q7vg",
+                "cve_id": "CVE-2024-7318"
+            },
+            {
+                "ghsa_id": "GHSA-xgfv-xpx8-qhcr",
+                "cve_id": "CVE-2024-8698"
+            },
+            {
+                "ghsa_id": "GHSA-w8gr-xwp4-r9f7",
+                "cve_id": "CVE-2024-8883"
+            },
+            {
+                "ghsa_id": "GHSA-5rxp-2rhr-qwqv",
+                "cve_id": "CVE-2024-7341"
+            },
+            {
+                "ghsa_id": "GHSA-c25h-c27q-5qpv",
+                "cve_id": "CVE-2024-5967"
+            },
+            {
+                "ghsa_id": "GHSA-4vc8-pg5c-vg4x",
+                "cve_id": "CVE-2021-3754"
+            },
+            {
+                "ghsa_id": "GHSA-cq42-vhv7-xr7p",
+                "cve_id": "CVE-2024-1722"
+            },
+            {
+                "ghsa_id": "GHSA-gc7q-jgjv-vjr2",
+                "cve_id": "CVE-2024-4629"
+            },
+            {
+                "ghsa_id": "GHSA-2cww-fgmg-4jqc",
+                "cve_id": "CVE-2024-3656"
+            }
+        ]
+    }
+]

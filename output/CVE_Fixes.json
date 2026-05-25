@@ -1,0 +1,274 @@
+[
+    {
+        "cve_id": "CVE-2025-27606",
+        "github_owner": "element-hq",
+        "github_repo": "element-android",
+        "fixes": [
+            {
+                "commit_sha": "53bd78b05de375c6e6b0b5aa794a56b4ba95984c",
+                "commit_url": "https://github.com/element-hq/element-android/commit/53bd78b05de375c6e6b0b5aa794a56b4ba95984c",
+                "no_files": 1,
+                "additions": 1,
+                "deletions": 1,
+                "changes": 2
+            },
+            {
+                "commit_sha": "87d7fcdc8036a4db4da8c403f87c73a64a546304",
+                "commit_url": "https://github.com/element-hq/element-android/commit/87d7fcdc8036a4db4da8c403f87c73a64a546304",
+                "no_files": 4,
+                "additions": 19,
+                "deletions": 2,
+                "changes": 21
+            }
+        ]
+    },
+    {
+        "cve_id": "CVE-2024-26132",
+        "github_owner": "element-hq",
+        "github_repo": "element-android",
+        "fixes": [
+            {
+                "commit_sha": "8f9695a9a8d944cb9b92568cbd76578c51d32e07",
+                "commit_url": "https://github.com/element-hq/element-android/commit/8f9695a9a8d944cb9b92568cbd76578c51d32e07",
+                "no_files": 3,
+                "additions": 4,
+                "deletions": 3,
+                "changes": 7
+            }
+        ]
+    },
+    {
+        "cve_id": "CVE-2024-26131",
+        "github_owner": "element-hq",
+        "github_repo": "element-android",
+        "fixes": [
+            {
+                "commit_sha": "53734255ec270b0814946350787393dfcaa2a5a9",
+                "commit_url": "https://github.com/element-hq/element-android/commit/53734255ec270b0814946350787393dfcaa2a5a9",
+                "no_files": 2,
+                "additions": 20,
+                "deletions": 0,
+                "changes": 20
+            }
+        ]
+    },
+    {
+        "cve_id": "CVE-2025-48937",
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-rust-sdk",
+        "fixes": [
+            {
+                "commit_sha": "56980745b4f27f7dc72ac296e6aa003e5d92a75b",
+                "commit_url": "https://github.com/matrix-org/matrix-rust-sdk/commit/56980745b4f27f7dc72ac296e6aa003e5d92a75b",
+                "no_files": 1,
+                "additions": 5,
+                "deletions": 0,
+                "changes": 5
+            },
+            {
+                "commit_sha": "13c1d2048286bbabf5e7bc6b015aafee98f04d55",
+                "commit_url": "https://github.com/matrix-org/matrix-rust-sdk/commit/13c1d2048286bbabf5e7bc6b015aafee98f04d55",
+                "no_files": 3,
+                "additions": 107,
+                "deletions": 2,
+                "changes": 109
+            }
+        ]
+    },
+    {
+        "cve_id": "CVE-2022-39252",
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-rust-sdk",
+        "fixes": [
+            {
+                "commit_sha": "093fb5d0aa21c0b5eaea6ec96b477f1075271cbb",
+                "commit_url": "https://github.com/matrix-org/matrix-rust-sdk/commit/093fb5d0aa21c0b5eaea6ec96b477f1075271cbb",
+                "no_files": 1,
+                "additions": 31,
+                "deletions": 2,
+                "changes": 33
+            },
+            {
+                "commit_sha": "41449d2cc360e347f5d4e1c154ec1e3185f11acd",
+                "commit_url": "https://github.com/matrix-org/matrix-rust-sdk/commit/41449d2cc360e347f5d4e1c154ec1e3185f11acd",
+                "no_files": 1,
+                "additions": 60,
+                "deletions": 4,
+                "changes": 64
+            }
+        ]
+    },
+    {
+        "cve_id": "CVE-2024-34353",
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-rust-sdk",
+        "fixes": [
+            {
+                "commit_sha": "71136e44c03c79f80d6d1a2446673bc4d53a2067",
+                "commit_url": "https://github.com/matrix-org/matrix-rust-sdk/commit/71136e44c03c79f80d6d1a2446673bc4d53a2067",
+                "no_files": 1,
+                "additions": 27,
+                "deletions": 0,
+                "changes": 27
+            },
+            {
+                "commit_sha": "fa10bbb5dd0f9120a51aa1854cec752e25790bb0",
+                "commit_url": "https://github.com/matrix-org/matrix-rust-sdk/commit/fa10bbb5dd0f9120a51aa1854cec752e25790bb0",
+                "no_files": 2,
+                "additions": 105,
+                "deletions": 8,
+                "changes": 113
+            }
+        ]
+    },
+    {
+        "cve_id": "CVE-2025-66622",
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-rust-sdk",
+        "fixes": [
+            {
+                "commit_sha": "4ea0418abefab2aa93f8851a4d39c723e703e6b0",
+                "commit_url": "https://github.com/matrix-org/matrix-rust-sdk/commit/4ea0418abefab2aa93f8851a4d39c723e703e6b0",
+                "no_files": 3,
+                "additions": 107,
+                "deletions": 7,
+                "changes": 114
+            }
+        ]
+    },
+    {
+        "cve_id": "CVE-2024-40648",
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-rust-sdk",
+        "fixes": [
+            {
+                "commit_sha": "76a7052149bb8f722df12da915b3a06d19a6695a",
+                "commit_url": "https://github.com/matrix-org/matrix-rust-sdk/commit/76a7052149bb8f722df12da915b3a06d19a6695a",
+                "no_files": 2,
+                "additions": 94,
+                "deletions": 5,
+                "changes": 99
+            }
+        ]
+    },
+    {
+        "cve_id": "CVE-2025-59047",
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-rust-sdk",
+        "fixes": [
+            {
+                "commit_sha": "ce3b67f801446387972ff120e907ca828a9f1207",
+                "commit_url": "https://github.com/matrix-org/matrix-rust-sdk/commit/ce3b67f801446387972ff120e907ca828a9f1207",
+                "no_files": 1,
+                "additions": 1,
+                "deletions": 1,
+                "changes": 2
+            }
+        ]
+    },
+    {
+        "cve_id": "CVE-2022-39255",
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-ios-sdk",
+        "fixes": [
+            {
+                "commit_sha": "5ca86c328a5faaab429c240551cb9ca8f0f6262c",
+                "commit_url": "https://github.com/matrix-org/matrix-ios-sdk/commit/5ca86c328a5faaab429c240551cb9ca8f0f6262c",
+                "no_files": 44,
+                "additions": 2396,
+                "deletions": 199,
+                "changes": 2595
+            }
+        ]
+    },
+    {
+        "cve_id": "CVE-2022-39257",
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-ios-sdk",
+        "fixes": [
+            {
+                "commit_sha": "5ca86c328a5faaab429c240551cb9ca8f0f6262c",
+                "commit_url": "https://github.com/matrix-org/matrix-ios-sdk/commit/5ca86c328a5faaab429c240551cb9ca8f0f6262c",
+                "no_files": 44,
+                "additions": 2396,
+                "deletions": 199,
+                "changes": 2595
+            }
+        ]
+    },
+    {
+        "cve_id": "CVE-2024-34063",
+        "github_owner": "matrix-org",
+        "github_repo": "vodozemac",
+        "fixes": [
+            {
+                "commit_sha": "297548cad4016ce448c4b5007c54db7ee39489d9",
+                "commit_url": "https://github.com/matrix-org/vodozemac/commit/297548cad4016ce448c4b5007c54db7ee39489d9",
+                "no_files": 1,
+                "additions": 9,
+                "deletions": 9,
+                "changes": 18
+            }
+        ]
+    },
+    {
+        "cve_id": "CVE-2024-40640",
+        "github_owner": "matrix-org",
+        "github_repo": "vodozemac",
+        "fixes": [
+            {
+                "commit_sha": "734b6c6948d4b2bdee3dd8b4efa591d93a61d272",
+                "commit_url": "https://github.com/matrix-org/vodozemac/commit/734b6c6948d4b2bdee3dd8b4efa591d93a61d272",
+                "no_files": 4,
+                "additions": 21,
+                "deletions": 12,
+                "changes": 33
+            }
+        ]
+    },
+    {
+        "cve_id": "CVE-2025-11538",
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "fixes": [
+            {
+                "commit_sha": "9e98f2bf961f68853cea6fbec58b512ed8be7ca9",
+                "commit_url": "https://github.com/keycloak/keycloak/commit/9e98f2bf961f68853cea6fbec58b512ed8be7ca9",
+                "no_files": 3,
+                "additions": 33,
+                "deletions": 62,
+                "changes": 95
+            }
+        ]
+    },
+    {
+        "cve_id": "CVE-2025-13467",
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "fixes": [
+            {
+                "commit_sha": "754c070cf8ca187dcc71f0f72ff3130ff2195328",
+                "commit_url": "https://github.com/keycloak/keycloak/commit/754c070cf8ca187dcc71f0f72ff3130ff2195328",
+                "no_files": 11,
+                "additions": 207,
+                "deletions": 3,
+                "changes": 210
+            }
+        ]
+    },
+    {
+        "cve_id": "CVE-2024-10270",
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "fixes": [
+            {
+                "commit_sha": "5d6c91f3309db468b0fe4834e88c3d25649f73e4",
+                "commit_url": "https://github.com/keycloak/keycloak/commit/5d6c91f3309db468b0fe4834e88c3d25649f73e4",
+                "no_files": 2,
+                "additions": 80,
+                "deletions": 18,
+                "changes": 98
+            }
+        ]
+    }
+]

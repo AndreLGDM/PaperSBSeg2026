@@ -1,0 +1,995 @@
+[
+    {
+        "github_owner": "element-hq",
+        "github_repo": "element-android",
+        "cve_id": "CVE-2025-27606",
+        "cve_status": "Analyzed",
+        "cvss_version": "3.1",
+        "cvss_score": 5.1,
+        "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+        "cwe_list": [
+            "CWE-488"
+        ],
+        "url_list": [
+            "https://github.com/element-hq/element-android/security/advisories/GHSA-632v-9pm3-m8ch",
+            "https://github.com/element-hq/element-android/commit/53bd78b05de375c6e6b0b5aa794a56b4ba95984c",
+            "https://github.com/element-hq/element-android/commit/87d7fcdc8036a4db4da8c403f87c73a64a546304"
+        ]
+    },
+    {
+        "github_owner": "element-hq",
+        "github_repo": "element-android",
+        "cve_id": "CVE-2021-40824",
+        "cve_status": "Modified",
+        "cvss_version": "3.1",
+        "cvss_score": 5.9,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+        "cwe_list": [
+            "CWE-290"
+        ],
+        "url_list": [
+            "https://matrix.org/blog/2021/09/13/vulnerability-disclosure-key-sharing",
+            "https://github.com/matrix-org/matrix-android-sdk2/releases/tag/v1.2.2"
+        ]
+    },
+    {
+        "github_owner": "element-hq",
+        "github_repo": "element-android",
+        "cve_id": "CVE-2024-26132",
+        "cve_status": "Analyzed",
+        "cvss_version": "3.1",
+        "cvss_score": 4.0,
+        "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+        "cwe_list": [
+            "CWE-200"
+        ],
+        "url_list": [
+            "https://github.com/element-hq/element-android/security/advisories/GHSA-8wj9-cx7h-pvm4",
+            "https://element.io/blog/security-release-element-android-1-6-12",
+            "https://github.com/element-hq/element-android/commit/8f9695a9a8d944cb9b92568cbd76578c51d32e07"
+        ]
+    },
+    {
+        "github_owner": "element-hq",
+        "github_repo": "element-android",
+        "cve_id": "CVE-2024-26131",
+        "cve_status": "Analyzed",
+        "cvss_version": "3.1",
+        "cvss_score": 8.4,
+        "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "cwe_list": [
+            "CWE-940",
+            "CWE-923"
+        ],
+        "url_list": [
+            "https://github.com/element-hq/element-android/security/advisories/GHSA-j6pr-fpc8-q9vm",
+            "https://element.io/blog/security-release-element-android-1-6-12",
+            "https://support.google.com/faqs/answer/9267555?hl=en",
+            "https://github.com/element-hq/element-android/commit/53734255ec270b0814946350787393dfcaa2a5a9"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-rust-sdk",
+        "cve_id": "CVE-2025-48937",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 4.9,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N",
+        "cwe_list": [
+            "CWE-290"
+        ],
+        "url_list": [
+            "https://github.com/matrix-org/matrix-rust-sdk/security/advisories/GHSA-x958-rvg6-956w",
+            "https://github.com/matrix-org/matrix-rust-sdk/commit/56980745b4f27f7dc72ac296e6aa003e5d92a75b",
+            "https://github.com/matrix-org/matrix-rust-sdk/commit/13c1d2048286bbabf5e7bc6b015aafee98f04d55",
+            "https://spec.matrix.org/v1.14/client-server-api/#mmegolmv1aes-sha2"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-rust-sdk",
+        "cve_id": "CVE-2022-39252",
+        "cve_status": "Modified",
+        "cvss_version": "3.1",
+        "cvss_score": 8.6,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
+        "cwe_list": [
+            "CWE-322",
+            "CWE-287"
+        ],
+        "url_list": [
+            "https://github.com/matrix-org/matrix-rust-sdk/commit/093fb5d0aa21c0b5eaea6ec96b477f1075271cbb",
+            "https://github.com/matrix-org/matrix-rust-sdk/security/advisories/GHSA-vp68-2wrm-69qm",
+            "https://github.com/matrix-org/matrix-rust-sdk/releases/tag/matrix-sdk-0.6.0",
+            "https://github.com/matrix-org/matrix-rust-sdk/commit/41449d2cc360e347f5d4e1c154ec1e3185f11acd"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-rust-sdk",
+        "cve_id": "CVE-2024-34353",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 5.5,
+        "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+        "cwe_list": [
+            "CWE-532"
+        ],
+        "url_list": [
+            "https://github.com/matrix-org/matrix-rust-sdk/security/advisories/GHSA-9ggc-845v-gcgv",
+            "https://github.com/matrix-org/matrix-rust-sdk/commit/71136e44c03c79f80d6d1a2446673bc4d53a2067",
+            "https://github.com/matrix-org/matrix-rust-sdk/commit/fa10bbb5dd0f9120a51aa1854cec752e25790bb0",
+            "https://crates.io/crates/matrix-sdk-crypto/0.7.1",
+            "https://github.com/matrix-org/matrix-rust-sdk/releases/tag/matrix-sdk-crypto-0.7.1"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-rust-sdk",
+        "cve_id": "CVE-2025-66622",
+        "cve_status": "Analyzed",
+        "cvss_version": "4.0",
+        "cvss_score": 1.3,
+        "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "cwe_list": [
+            "CWE-755"
+        ],
+        "url_list": [
+            "https://rustsec.org/advisories/RUSTSEC-2025-0135.html",
+            "https://github.com/matrix-org/matrix-rust-sdk/commit/4ea0418abefab2aa93f8851a4d39c723e703e6b0",
+            "https://github.com/matrix-org/matrix-rust-sdk/security/advisories/GHSA-jj6p-3m75-g2p3",
+            "https://github.com/matrix-org/matrix-rust-sdk/pull/5924"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-rust-sdk",
+        "cve_id": "CVE-2024-40648",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 5.4,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+        "cwe_list": [
+            "CWE-287"
+        ],
+        "url_list": [
+            "https://github.com/matrix-org/matrix-rust-sdk/security/advisories/GHSA-4qg4-cvh2-crgg",
+            "https://github.com/matrix-org/matrix-rust-sdk/commit/76a7052149bb8f722df12da915b3a06d19a6695a"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-rust-sdk",
+        "cve_id": "CVE-2025-53549",
+        "cve_status": "Deferred",
+        "cvss_version": "4.0",
+        "cvss_score": 5.2,
+        "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "cwe_list": [
+            "CWE-89"
+        ],
+        "url_list": [
+            "https://github.com/matrix-org/matrix-rust-sdk/pull/4849",
+            "https://github.com/matrix-org/matrix-rust-sdk/security/advisories/GHSA-275g-g844-73jh"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-rust-sdk",
+        "cve_id": "CVE-2024-52813",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 4.3,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+        "cwe_list": [
+            "CWE-223"
+        ],
+        "url_list": [
+            "https://github.com/matrix-org/matrix-rust-sdk/security/advisories/GHSA-r5vf-wf4h-82gg",
+            "https://github.com/matrix-org/matrix-rust-sdk/pull/3795"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-rust-sdk",
+        "cve_id": "CVE-2025-59047",
+        "cve_status": "Deferred",
+        "cvss_version": "4.0",
+        "cvss_score": 2.7,
+        "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "cwe_list": [
+            "CWE-682"
+        ],
+        "url_list": [
+            "https://github.com/matrix-org/matrix-rust-sdk/security/advisories/GHSA-qhj8-q5r6-8q6j",
+            "https://github.com/matrix-org/matrix-rust-sdk/releases/tag/matrix-sdk-base-0.14.1",
+            "https://github.com/matrix-org/matrix-rust-sdk/commit/ce3b67f801446387972ff120e907ca828a9f1207",
+            "https://github.com/matrix-org/matrix-rust-sdk/pull/5635"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "olm",
+        "cve_id": "CVE-2024-45191",
+        "cve_status": "Analyzed",
+        "cvss_version": "3.1",
+        "cvss_score": 5.3,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N",
+        "cwe_list": [
+            "CWE-208"
+        ],
+        "url_list": [
+            "https://gitlab.matrix.org/matrix-org/olm/",
+            "https://soatok.blog/2024/08/14/security-issues-in-matrixs-olm-library/",
+            "https://gitlab.matrix.org/matrix-org/olm/-/commit/6d4b5b07887821a95b144091c8497d09d377f985",
+            "https://news.ycombinator.com/item?id=41249371"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "olm",
+        "cve_id": "CVE-2024-45192",
+        "cve_status": "Analyzed",
+        "cvss_version": "3.1",
+        "cvss_score": 5.3,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N",
+        "cwe_list": [
+            "CWE-385"
+        ],
+        "url_list": [
+            "https://gitlab.matrix.org/matrix-org/olm/",
+            "https://soatok.blog/2024/08/14/security-issues-in-matrixs-olm-library/",
+            "https://gitlab.matrix.org/matrix-org/olm/-/commit/6d4b5b07887821a95b144091c8497d09d377f985",
+            "https://news.ycombinator.com/item?id=41249371"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "olm",
+        "cve_id": "CVE-2021-44538",
+        "cve_status": "Modified",
+        "cvss_version": "3.1",
+        "cvss_score": 9.8,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "cwe_list": [
+            "CWE-119"
+        ],
+        "url_list": [
+            "https://lists.debian.org/debian-lts-announce/2022/01/msg00001.html",
+            "https://www.debian.org/security/2022/dsa-5034",
+            "https://gitlab.matrix.org/matrix-org/olm/-/tags",
+            "https://matrix.org/blog/2021/12/13/disclosure-buffer-overflow-in-libolm-and-matrix-js-sdk"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "olm",
+        "cve_id": "CVE-2021-34813",
+        "cve_status": "Modified",
+        "cvss_version": "3.1",
+        "cvss_score": 9.8,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "cwe_list": [
+            "CWE-787"
+        ],
+        "url_list": [
+            "https://gitlab.matrix.org/matrix-org/olm/-/releases/3.2.3",
+            "https://gitlab.matrix.org/matrix-org/olm/-/commit/ccc0d122ee1b4d5e5ca4ec1432086be17d5f901b",
+            "https://matrix.org/blog/2021/06/14/adventures-in-fuzzing-libolm"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "olm",
+        "cve_id": "CVE-2024-45193",
+        "cve_status": "Analyzed",
+        "cvss_version": "3.1",
+        "cvss_score": 4.3,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+        "cwe_list": [
+            "CWE-327"
+        ],
+        "url_list": [
+            "https://gitlab.matrix.org/matrix-org/olm/",
+            "https://soatok.blog/2024/08/14/security-issues-in-matrixs-olm-library/",
+            "https://gitlab.matrix.org/matrix-org/olm/-/commit/6d4b5b07887821a95b144091c8497d09d377f985",
+            "https://news.ycombinator.com/item?id=41249371"
+        ]
+    },
+    {
+        "github_owner": "element-hq",
+        "github_repo": "element-ios",
+        "cve_id": "CVE-2022-41904",
+        "cve_status": "Modified",
+        "cvss_version": "3.1",
+        "cvss_score": 6.4,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+        "cwe_list": [
+            "CWE-357"
+        ],
+        "url_list": [
+            "https://github.com/vector-im/element-ios/releases/tag/v1.9.7",
+            "https://github.com/vector-im/element-ios/security/advisories/GHSA-fm8m-99j7-323g"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-ios-sdk",
+        "cve_id": "CVE-2022-39255",
+        "cve_status": "Modified",
+        "cvss_version": "3.1",
+        "cvss_score": 8.6,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
+        "cwe_list": [
+            "CWE-322",
+            "CWE-287"
+        ],
+        "url_list": [
+            "https://github.com/matrix-org/matrix-ios-sdk/commit/5ca86c328a5faaab429c240551cb9ca8f0f6262c",
+            "https://github.com/matrix-org/matrix-ios-sdk/security/advisories/GHSA-hw6g-j8v6-9hcm",
+            "https://github.com/matrix-org/matrix-ios-sdk/releases/tag/v0.23.19",
+            "https://matrix.org/blog/2022/09/28/upgrade-now-to-address-encryption-vulns-in-matrix-sdks-and-clients"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "matrix-ios-sdk",
+        "cve_id": "CVE-2022-39257",
+        "cve_status": "Modified",
+        "cvss_version": "3.1",
+        "cvss_score": 7.5,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+        "cwe_list": [
+            "CWE-322",
+            "CWE-287"
+        ],
+        "url_list": [
+            "https://github.com/matrix-org/matrix-ios-sdk/commit/5ca86c328a5faaab429c240551cb9ca8f0f6262c",
+            "https://github.com/matrix-org/matrix-ios-sdk/security/advisories/GHSA-qxr3-5jmq-xcf4",
+            "https://github.com/matrix-org/matrix-ios-sdk/releases/tag/v0.23.19",
+            "https://matrix.org/blog/2022/09/28/upgrade-now-to-address-encryption-vulns-in-matrix-sdks-and-clients"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "vodozemac",
+        "cve_id": "CVE-2024-34063",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 2.5,
+        "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+        "cwe_list": [
+            "CWE-1188"
+        ],
+        "url_list": [
+            "https://github.com/matrix-org/vodozemac/commit/297548cad4016ce448c4b5007c54db7ee39489d9",
+            "https://github.com/matrix-org/vodozemac/security/advisories/GHSA-c3hm-hxwf-g5c6"
+        ]
+    },
+    {
+        "github_owner": "matrix-org",
+        "github_repo": "vodozemac",
+        "cve_id": "CVE-2024-40640",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 2.9,
+        "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+        "cwe_list": [
+            "CWE-208"
+        ],
+        "url_list": [
+            "https://github.com/matrix-org/vodozemac/security/advisories/GHSA-j8cm-g7r6-hfpq",
+            "https://arxiv.org/abs/2108.04600",
+            "https://github.com/matrix-org/vodozemac/commit/734b6c6948d4b2bdee3dd8b4efa591d93a61d272"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2025-11538",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 6.8,
+        "cvss_vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+        "cwe_list": [
+            "CWE-1327"
+        ],
+        "url_list": [
+            "https://github.com/keycloak/keycloak/pull/43574",
+            "https://access.redhat.com/security/cve/CVE-2025-11538",
+            "https://access.redhat.com/errata/RHSA-2025:21371",
+            "https://github.com/keycloak/keycloak/commit/9e98f2bf961f68853cea6fbec58b512ed8be7ca9",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2402622",
+            "https://access.redhat.com/errata/RHSA-2025:21370"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2025-9162",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 4.9,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
+        "cwe_list": [
+            "CWE-526"
+        ],
+        "url_list": [
+            "https://access.redhat.com/errata/RHSA-2025:15339",
+            "https://access.redhat.com/errata/RHSA-2025:15338",
+            "https://access.redhat.com/errata/RHSA-2025:15337",
+            "https://access.redhat.com/security/cve/CVE-2025-9162",
+            "https://access.redhat.com/errata/RHSA-2025:15336",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2389396",
+            "https://access.redhat.com/errata/RHSA-2025:16400",
+            "https://access.redhat.com/errata/RHSA-2025:16399"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2025-7365",
+        "cve_status": "Modified",
+        "cvss_version": "3.1",
+        "cvss_score": 7.1,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+        "cwe_list": [
+            "CWE-346"
+        ],
+        "url_list": [
+            "https://access.redhat.com/security/cve/CVE-2025-7365",
+            "https://github.com/keycloak/keycloak/pull/40520",
+            "https://access.redhat.com/errata/RHSA-2025:12016",
+            "https://access.redhat.com/errata/RHSA-2025:11987",
+            "https://github.com/keycloak/keycloak/issues/40446",
+            "https://access.redhat.com/errata/RHSA-2025:12015",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2378852",
+            "https://access.redhat.com/errata/RHSA-2025:11986"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2024-1722",
+        "cve_status": "Analyzed",
+        "cvss_version": "3.1",
+        "cvss_score": 3.7,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+        "cwe_list": [
+            "CWE-645"
+        ],
+        "url_list": [
+            "https://access.redhat.com/security/cve/CVE-2024-1722",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2265389"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2024-4629",
+        "cve_status": "Modified",
+        "cvss_version": "3.1",
+        "cvss_score": 6.5,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+        "cwe_list": [
+            "CWE-837"
+        ],
+        "url_list": [
+            "https://github.com/hnsecurity/vulns/blob/main/HNS-2024-09-Keycloak.md",
+            "https://access.redhat.com/errata/RHSA-2024:6501",
+            "https://access.redhat.com/security/cve/CVE-2024-4629",
+            "https://security.humanativaspa.it/an-analysis-of-the-keycloak-authentication-system/",
+            "https://access.redhat.com/errata/RHSA-2024:6493",
+            "https://access.redhat.com/errata/RHSA-2024:6495",
+            "https://access.redhat.com/errata/RHSA-2024:6497",
+            "https://access.redhat.com/errata/RHSA-2024:6494",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2276761",
+            "https://access.redhat.com/errata/RHSA-2024:6499",
+            "https://access.redhat.com/errata/RHSA-2024:6500"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2025-0604",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 5.4,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+        "cwe_list": [
+            "CWE-287"
+        ],
+        "url_list": [
+            "https://access.redhat.com/errata/RHSA-2025:2545",
+            "https://access.redhat.com/errata/RHSA-2025:2544",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2338993",
+            "https://access.redhat.com/security/cve/CVE-2025-0604"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2025-10044",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 4.3,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N",
+        "cwe_list": [
+            "CWE-79"
+        ],
+        "url_list": [
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2393551",
+            "https://access.redhat.com/errata/RHSA-2025:19923",
+            "https://github.com/keycloak/keycloak/pull/42443",
+            "https://access.redhat.com/errata/RHSA-2025:16400",
+            "https://access.redhat.com/errata/RHSA-2025:16399",
+            "https://access.redhat.com/errata/RHSA-2025:19925",
+            "https://access.redhat.com/security/cve/CVE-2025-10044"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2025-7784",
+        "cve_status": "Modified",
+        "cvss_version": "3.1",
+        "cvss_score": 6.5,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
+        "cwe_list": [
+            "CWE-269"
+        ],
+        "url_list": [
+            "https://access.redhat.com/security/cve/CVE-2025-7784",
+            "https://github.com/keycloak/keycloak/issues/39956",
+            "https://access.redhat.com/errata/RHSA-2025:12016",
+            "https://access.redhat.com/errata/RHSA-2025:12015",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2381861"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2024-10973",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 5.7,
+        "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+        "cwe_list": [
+            "CWE-319"
+        ],
+        "url_list": [
+            "https://access.redhat.com/security/cve/CVE-2024-10973",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2324361"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2021-3754",
+        "cve_status": "Modified",
+        "cvss_version": "3.1",
+        "cvss_score": 5.3,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+        "cwe_list": [
+            "CWE-20"
+        ],
+        "url_list": [
+            "https://bugzilla.redhat.com/show_bug.cgi?id=1999196",
+            "https://access.redhat.com/security/cve/CVE-2021-3754"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2025-1391",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 5.4,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+        "cwe_list": [
+            "CWE-284"
+        ],
+        "url_list": [
+            "https://access.redhat.com/errata/RHSA-2025:2544",
+            "https://access.redhat.com/security/cve/CVE-2025-1391",
+            "https://github.com/keycloak/keycloak/issues/37169",
+            "https://access.redhat.com/errata/RHSA-2025:2545",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2346082",
+            "https://github.com/keycloak/keycloak/pull/37235"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2024-7341",
+        "cve_status": "Modified",
+        "cvss_version": "3.1",
+        "cvss_score": 7.1,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+        "cwe_list": [
+            "CWE-384"
+        ],
+        "url_list": [
+            "https://access.redhat.com/errata/RHSA-2024:6501",
+            "https://access.redhat.com/errata/RHSA-2024:6503",
+            "https://access.redhat.com/errata/RHSA-2024:6502",
+            "https://access.redhat.com/security/cve/CVE-2024-7341",
+            "https://access.redhat.com/errata/RHSA-2024:6493",
+            "https://access.redhat.com/errata/RHSA-2024:6495",
+            "https://access.redhat.com/errata/RHSA-2024:6497",
+            "https://access.redhat.com/errata/RHSA-2024:6494",
+            "https://github.com/advisories/GHSA-j76j-rqwj-jmvv",
+            "https://access.redhat.com/errata/RHSA-2024:6499",
+            "https://access.redhat.com/errata/RHSA-2024:6500",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2302064"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2024-8883",
+        "cve_status": "Modified",
+        "cvss_version": "3.1",
+        "cvss_score": 6.1,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+        "cwe_list": [
+            "CWE-601"
+        ],
+        "url_list": [
+            "https://access.redhat.com/errata/RHSA-2024:8823",
+            "https://access.redhat.com/security/cve/CVE-2024-8883",
+            "https://access.redhat.com/errata/RHSA-2024:10385",
+            "https://access.redhat.com/errata/RHSA-2024:6880",
+            "https://access.redhat.com/errata/RHSA-2024:6882",
+            "https://access.redhat.com/errata/RHSA-2024:6878",
+            "https://access.redhat.com/errata/RHSA-2024:6890",
+            "https://access.redhat.com/errata/RHSA-2024:6888",
+            "https://github.com/keycloak/keycloak/blob/main/services/src/main/java/org/keycloak/protocol/oidc/utils/RedirectUtils.java",
+            "https://access.redhat.com/errata/RHSA-2024:10386",
+            "https://access.redhat.com/errata/RHSA-2024:6886",
+            "https://access.redhat.com/errata/RHSA-2024:6889",
+            "https://access.redhat.com/errata/RHSA-2024:8824",
+            "https://access.redhat.com/errata/RHSA-2024:6887",
+            "https://access.redhat.com/errata/RHSA-2024:6879",
+            "https://access.redhat.com/errata/RHSA-2024:8826",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2312511"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2024-10451",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 5.9,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+        "cwe_list": [
+            "CWE-798"
+        ],
+        "url_list": [
+            "https://access.redhat.com/errata/RHSA-2024:10176",
+            "https://access.redhat.com/errata/RHSA-2024:10175",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2322096",
+            "https://access.redhat.com/errata/RHSA-2024:10178",
+            "https://access.redhat.com/security/cve/CVE-2024-10451",
+            "https://access.redhat.com/errata/RHSA-2024:10177"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2025-10939",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 3.7,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+        "cwe_list": [
+            "CWE-427"
+        ],
+        "url_list": [
+            "https://github.com/keycloak/keycloak/issues/43763",
+            "https://access.redhat.com/errata/RHSA-2025:21371",
+            "https://access.redhat.com/security/cve/CVE-2025-10939",
+            "https://github.com/keycloak/keycloak/pull/43765",
+            "https://access.redhat.com/errata/RHSA-2025:21370",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2398025"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2025-3910",
+        "cve_status": "Analyzed",
+        "cvss_version": "3.1",
+        "cvss_score": 5.4,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N",
+        "cwe_list": [
+            "CWE-287"
+        ],
+        "url_list": [
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2361923",
+            "https://github.com/keycloak/keycloak/issues/39349",
+            "https://access.redhat.com/security/cve/CVE-2025-3910",
+            "https://access.redhat.com/errata/RHSA-2025:4335",
+            "https://access.redhat.com/errata/RHSA-2025:4336"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2025-3501",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 8.2,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+        "cwe_list": [
+            "CWE-297"
+        ],
+        "url_list": [
+            "https://github.com/keycloak/keycloak/pull/39366",
+            "https://access.redhat.com/errata/RHSA-2025:8672",
+            "https://access.redhat.com/errata/RHSA-2025:8690",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2358834",
+            "https://github.com/keycloak/keycloak/issues/39350",
+            "https://access.redhat.com/security/cve/CVE-2025-3501",
+            "https://access.redhat.com/errata/RHSA-2025:4335",
+            "https://access.redhat.com/errata/RHSA-2025:4336"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2024-11736",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 4.9,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
+        "cwe_list": [
+            "CWE-526"
+        ],
+        "url_list": [
+            "https://access.redhat.com/security/cve/CVE-2024-11736",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2328850",
+            "https://access.redhat.com/errata/RHSA-2025:0300",
+            "https://access.redhat.com/errata/RHSA-2025:0299"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2024-11734",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 6.5,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+        "cwe_list": [
+            "CWE-693"
+        ],
+        "url_list": [
+            "https://access.redhat.com/errata/RHSA-2025:0300",
+            "https://access.redhat.com/security/cve/CVE-2024-11734",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2328846",
+            "https://access.redhat.com/errata/RHSA-2025:0299"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2024-9666",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 4.7,
+        "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+        "cwe_list": [
+            "CWE-444"
+        ],
+        "url_list": [
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2317440",
+            "https://access.redhat.com/errata/RHSA-2024:10176",
+            "https://access.redhat.com/errata/RHSA-2024:10175",
+            "https://access.redhat.com/errata/RHSA-2024:10178",
+            "https://access.redhat.com/security/cve/CVE-2024-9666",
+            "https://access.redhat.com/errata/RHSA-2024:10177"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2025-11419",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 7.5,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "cwe_list": [
+            "CWE-770"
+        ],
+        "url_list": [
+            "https://access.redhat.com/errata/RHSA-2025:18889",
+            "https://access.redhat.com/errata/RHSA-2025:18890",
+            "https://access.redhat.com/security/cve/CVE-2025-11419",
+            "https://access.redhat.com/errata/RHSA-2025:18255",
+            "https://access.redhat.com/errata/RHSA-2025:18254",
+            "https://github.com/keycloak/keycloak/issues/43020",
+            "https://github.com/keycloak/keycloak/discussions/25209",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2402142"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2025-13467",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 5.5,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:L/I:L/A:N",
+        "cwe_list": [
+            "CWE-502"
+        ],
+        "url_list": [
+            "https://access.redhat.com/errata/RHSA-2025:22091",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2416038",
+            "https://access.redhat.com/errata/RHSA-2025:22088",
+            "https://github.com/keycloak/keycloak/issues/44478",
+            "https://github.com/keycloak/keycloak/commit/754c070cf8ca187dcc71f0f72ff3130ff2195328",
+            "https://access.redhat.com/security/cve/CVE-2025-13467",
+            "https://access.redhat.com/errata/RHSA-2025:22089",
+            "https://access.redhat.com/errata/RHSA-2025:22090"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2024-10492",
+        "cve_status": "Deferred",
+        "cvss_version": "3.0",
+        "cvss_score": 2.7,
+        "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N",
+        "cwe_list": [
+            "CWE-73"
+        ],
+        "url_list": [
+            "https://access.redhat.com/security/cve/CVE-2024-10492",
+            "https://access.redhat.com/errata/RHSA-2024:10176",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2322447",
+            "https://access.redhat.com/errata/RHSA-2024:10175",
+            "https://access.redhat.com/errata/RHSA-2024:10178",
+            "https://github.com/keycloak/keycloak/issues/35215",
+            "https://github.com/keycloak/keycloak/pull/35223",
+            "https://access.redhat.com/errata/RHSA-2024:10177"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2024-3656",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 8.1,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+        "cwe_list": [
+            "CWE-200"
+        ],
+        "url_list": [
+            "https://github.com/advisories/GHSA-2cww-fgmg-4jqc",
+            "https://news.ycombinator.com/item?id=42136000",
+            "https://access.redhat.com/security/cve/CVE-2024-3656",
+            "https://github.com/hnsecurity/vulns/blob/main/HNS-2024-08-Keycloak.md",
+            "https://security.humanativaspa.it/an-analysis-of-the-keycloak-authentication-system/",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2274403",
+            "https://access.redhat.com/errata/RHSA-2024:3572",
+            "https://access.redhat.com/errata/RHSA-2024:3575"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2024-5967",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 2.7,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N",
+        "cwe_list": [
+            "CWE-276"
+        ],
+        "url_list": [
+            "https://access.redhat.com/errata/RHSA-2024:6501",
+            "https://access.redhat.com/security/cve/CVE-2024-5967",
+            "https://access.redhat.com/errata/RHSA-2024:6493",
+            "https://access.redhat.com/errata/RHSA-2024:6495",
+            "https://access.redhat.com/errata/RHSA-2024:6497",
+            "https://access.redhat.com/errata/RHSA-2024:6494",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2292200",
+            "https://access.redhat.com/errata/RHSA-2024:6499",
+            "https://access.redhat.com/errata/RHSA-2024:6500"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2024-10270",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 6.5,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+        "cwe_list": [
+            "CWE-1333"
+        ],
+        "url_list": [
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2321214",
+            "https://github.com/advisories/GHSA-wq8x-cg39-8mrr",
+            "https://access.redhat.com/errata/RHSA-2024:10176",
+            "https://access.redhat.com/security/cve/CVE-2024-10270",
+            "https://access.redhat.com/errata/RHSA-2024:10175",
+            "https://access.redhat.com/errata/RHSA-2024:10178",
+            "https://access.redhat.com/errata/RHSA-2024:10177",
+            "https://github.com/keycloak/keycloak/commit/5d6c91f3309db468b0fe4834e88c3d25649f73e4"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2024-8698",
+        "cve_status": "Deferred",
+        "cvss_version": "3.1",
+        "cvss_score": 7.7,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:L/A:L",
+        "cwe_list": [
+            "CWE-347"
+        ],
+        "url_list": [
+            "https://access.redhat.com/errata/RHSA-2024:8823",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2311641",
+            "https://access.redhat.com/errata/RHSA-2024:6880",
+            "https://access.redhat.com/errata/RHSA-2024:6882",
+            "https://access.redhat.com/errata/RHSA-2024:6878",
+            "https://access.redhat.com/errata/RHSA-2024:6890",
+            "https://access.redhat.com/errata/RHSA-2024:6888",
+            "https://access.redhat.com/errata/RHSA-2024:8824",
+            "https://access.redhat.com/errata/RHSA-2024:6886",
+            "https://access.redhat.com/errata/RHSA-2024:6889",
+            "https://access.redhat.com/errata/RHSA-2024:8826",
+            "https://access.redhat.com/errata/RHSA-2024:6887",
+            "https://access.redhat.com/errata/RHSA-2024:6879",
+            "https://access.redhat.com/security/cve/CVE-2024-8698"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2024-7318",
+        "cve_status": "Analyzed",
+        "cvss_version": "3.1",
+        "cvss_score": 4.8,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N",
+        "cwe_list": [
+            "CWE-324"
+        ],
+        "url_list": [
+            "https://access.redhat.com/errata/RHSA-2024:6502",
+            "https://access.redhat.com/security/cve/CVE-2024-7318",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2301876",
+            "https://access.redhat.com/errata/RHSA-2024:6503"
+        ]
+    },
+    {
+        "github_owner": "keycloak",
+        "github_repo": "keycloak",
+        "cve_id": "CVE-2025-8419",
+        "cve_status": "Modified",
+        "cvss_version": "3.1",
+        "cvss_score": 5.3,
+        "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+        "cwe_list": [
+            "CWE-93"
+        ],
+        "url_list": [
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2385776",
+            "https://access.redhat.com/errata/RHSA-2025:15339",
+            "https://access.redhat.com/errata/RHSA-2025:15338",
+            "https://access.redhat.com/errata/RHSA-2025:15337",
+            "https://access.redhat.com/errata/RHSA-2025:15336",
+            "https://access.redhat.com/security/cve/CVE-2025-8419"
+        ]
+    }
+]
