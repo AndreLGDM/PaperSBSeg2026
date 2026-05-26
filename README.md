@@ -1,4 +1,4 @@
-# PaperSBSeg2026 - Replication Packege
+# PaperSBSeg2026 - Replication Package
 
 This is a replication package for the paper *Supporting Upstream Vulnerability Triage in Fork-Based Development: A Brazilian Government Experience*. 
 
@@ -24,7 +24,7 @@ the resulting CVE sets, and enriches each CVE with:
   total changes
 
 The resulting JSON datasets are stored in `output/` and can be used by the
-analysis scripts and notebook to answer the research questions.
+analysis scripts and a notebook to answer the research questions.
 
 ## Repository Structure
 
@@ -92,7 +92,7 @@ Run the full mining pipeline with:
 python pipeline.py <NVD_API_KEY> <GITHUB_TOKEN>
 ```
 
-The pipeline writes progress information to `pipeline.log` and saves generated
+The pipeline writes progress information to `pipeline.log` and saves the generated
 datasets under `output/`.
 
 After the data is collected, use `results.py` or `results.ipynb` to generate the
