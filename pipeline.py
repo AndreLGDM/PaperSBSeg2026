@@ -1,10 +1,8 @@
-from numpy import record
-
 import datalayer, util
 import time
 import logging
 import requests
-import sys
+import os
 from urllib.parse import urlparse
 
 logging.basicConfig(filename='pipeline.log', 
@@ -291,11 +289,9 @@ def start(nvdlib_token=None, github_token=None):
         logger.debug("Unable to run the pipeline, you must provide the NVD API and GitHub API access keys/tokens.")
 
 if __name__ == "__main__":
-    if len(sys.argv) > 2:
-        nvdlib_token = str(sys.argv[1])
-        github_token = str(sys.argv[2])
-        print(nvdlib_token)
-        print(github_token)
+    nvdlib_token = os.environ.get("NVD_API_KEY")
+    github_token = os.environ.get("GITHUB_TOKEN")
+    if nvdlib_token and github_token:
         start(nvdlib_token, github_token)
     else:
-        print("You must provide the NVD API access key and GitHub API access token.")
+        print("Set the NVD_API_KEY and GITHUB_TOKEN environment variables before running the pipeline.")

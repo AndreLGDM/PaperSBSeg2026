@@ -1,5 +1,3 @@
-from turtle import pd
-
 import datalayer
 import pandas
 import util
