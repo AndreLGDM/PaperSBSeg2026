@@ -13,5 +13,5 @@ The JSON files in this directory are the frozen snapshot used in the paper.
 
 The exact collection timestamp was not logged by the original run; the
 collection happened on or before the commit date above. New collections should
-use `python pipeline.py --output-dir output-new` so this snapshot is preserved,
-and record their date here or next to the new files.
+run `python pipeline.py`, which writes to `output-new/` by default and records
+the collection time in `output-new/COLLECTION.json`.

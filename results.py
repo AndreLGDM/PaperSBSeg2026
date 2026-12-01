@@ -156,16 +156,12 @@ def rq2_answer():
     results_data["no_cwe_in_both_top_25_and_top_10_kev_2025"] = len(cwe_top_25_and_top_10_kev_2025)
     results_data["no_cwe_in_both_top_25_and_top_10_kev_2024"] = len(cwe_top_25_and_top_10_kev_2024)
 
-    sorted_top_cwes = sorted(top_cwes.values(), reverse=True)
-    num_values = len(sorted_top_cwes)
-    top_20_percent_count = int(num_values * 0.20)
-    threshold_value = 0
-    if top_20_percent_count > 0:
-        threshold_value = sorted_top_cwes[top_20_percent_count - 1]
-    else:
-        threshold_value = float('inf') # Handle case where 20% is zero
-    
-    highest_20_percent_items = {key: value for key, value in top_cwes.items() if value >= threshold_value}
+    # Top 20% of the CWEs ranked by number of linked CVEs (ties keep table order).
+    # The previous threshold-based selection returned all CWEs when the cut-off
+    # value was 1, because most CWEs are linked to a single CVE.
+    top_20_percent_count = max(1, int(len(top_cwes) * 0.20))
+    ranked = sorted(top_cwes.items(), key=lambda item: item[1], reverse=True)
+    highest_20_percent_items = dict(ranked[:top_20_percent_count])
 
     top_20_cwes = []
     for key in highest_20_percent_items.keys():

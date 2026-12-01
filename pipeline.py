@@ -253,6 +253,7 @@ def mine_cves_fixing_commits(github_token=None) -> None:
                         "changes": files_map["changes"],
                     })
                 else:
+                    logger.error(f"[{record.get('github_owner')}/{record.get('github_repo')}] Could not retrieve fixing commit {url}; recording zero counts.")
                     cve_fixing_commit["fixes"].append({
                         "commit_sha": sha,
                         "commit_url": url,
@@ -304,15 +305,21 @@ def start(nvdlib_token=None, github_token=None):
 if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser(description="Collect upstream vulnerability data (five stages).")
-    parser.add_argument("--output-dir", default="./output",
-                        help="directory for the generated JSON files (default: ./output, "
-                             "which overwrites the frozen snapshot used in the paper)")
+    parser.add_argument("--output-dir", default="./output-new",
+                        help="directory for the generated JSON files (default: ./output-new; "
+                             "use ./output only to deliberately replace the paper snapshot)")
     args = parser.parse_args()
     os.makedirs(args.output_dir, exist_ok=True)
     datalayer.OUTPUT_DIR = args.output_dir.rstrip("/")
     nvdlib_token = os.environ.get("NVD_API_KEY")
     github_token = os.environ.get("GITHUB_TOKEN")
     if nvdlib_token and github_token:
+        import datetime, json
+        started = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
         start(nvdlib_token, github_token)
+        with open(f"{datalayer.OUTPUT_DIR}/COLLECTION.json", "w") as meta:
+            json.dump({"collection_started_utc": started,
+                       "collection_finished_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+                       "input": "input/target.json"}, meta, indent=4)
     else:
         print("Set the NVD_API_KEY and GITHUB_TOKEN environment variables before running the pipeline.")

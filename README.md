@@ -39,6 +39,10 @@ Repository organization:
 - `requirements-dev.txt` / `requirements-notebook.txt`: optional pytest and
   Jupyter dependencies.
 - `output/SNAPSHOT.md`: provenance of the frozen datasets.
+- `reproduce.sh`: one command that installs the exact environment, runs the
+  minimum test, the unit tests and the claim verifier, and saves the output to
+  `results/verify.txt`.
+- `.env.example`: template for the two optional credentials of the recollection.
 - `scripts/verify_claims.py`: automatically checks every number of Claims #1–#3
   against the values reported in the paper (PASS/FAIL).
 - `input/target.json`: monitored repositories, CPE products, platforms, and
@@ -174,6 +178,17 @@ network connection or credentials.
 
 # Experimentos (Experiments)
 
+**One command (recommended):**
+
+```bash
+./reproduce.sh
+```
+
+It creates `.venv`, installs `requirements.lock`, runs the minimum test, the
+unit tests and `scripts/verify_claims.py`, and writes everything to
+`results/verify.txt`. The last line must be `ALL CLAIMS REPRODUCED`. It takes
+about 1 minute (mostly package installation) and needs internet only for `pip`.
+
 There are two reproduction levels:
 
 1. **Analysis reproduction (recommended for review):** use the committed
@@ -261,11 +276,15 @@ Configuration files: none need to be changed; no flags are required.
 ## Notes on other results in the paper
 
 - The CWE table in the paper (Table 3) is the table printed by Claim #2.
-- The triage-state counts discussed in the paper (27 deferred, 14 requiring
-  adjustment, 10 already analyzed) correspond to the NVD `Status` column printed
-  by Claim #1 (`Deferred` 27, `Modified` 14, `Analyzed` 10) and are checked by
-  `scripts/verify_claims.py 1`. The AppSec team's decisions built on top of
-  these states are an organizational process and are not part of the artifact.
+- Interpretation note on the triage states: the paper presents 27 deferred,
+  14 requiring adjustment and 10 already analyzed CVEs as triage states. In the
+  data these counts are the NVD `vulnStatus` field (`Deferred` 27, `Modified`
+  14, `Analyzed` 10), printed in the `Status` column of Claim #1 and checked by
+  `scripts/verify_claims.py 1`. The artifact reproduces the counts; the AppSec
+  team's decisions based on them are an organizational process outside the
+  artifact. This wording will be aligned in the final version of the paper.
+- The "TOP 20%" list printed by Claim #2 ranks the CWEs by number of linked
+  CVEs and keeps the first 20% (8 of 44); ties at the cut-off keep table order.
 
 ## Full Data Recollection (optional, not a claim)
 
@@ -275,7 +294,7 @@ credentials without printing them and start the pipeline:
 ```bash
 export NVD_API_KEY='replace-with-your-key'
 export GITHUB_TOKEN='replace-with-your-token'
-python pipeline.py --output-dir output-new
+python pipeline.py            # writes to output-new/ (snapshot in output/ is kept)
 unset NVD_API_KEY GITHUB_TOKEN
 ```
 
@@ -288,8 +307,15 @@ The five stages are:
 5. retrieve statistics for GitHub fixing commits referenced by the CVEs.
 
 Progress is written to `pipeline.log`; generated data is written under
-the directory given by `--output-dir` (default `output/`, which overwrites the
-frozen snapshot described in `output/SNAPSHOT.md`). Expected resources are one CPU core, less than 1 GB RAM, less than
+the directory given by `--output-dir` (default `output-new/`, so the frozen
+snapshot described in `output/SNAPSHOT.md` is preserved), together with
+`COLLECTION.json` holding the collection start and end time (UTC). Failed
+commit lookups are logged as errors in `pipeline.log`.
+
+Credentials: copy `.env.example` for reference. The NVD key is free
+(https://nvd.nist.gov/developers/request-an-api-key); for GitHub, a
+fine-grained token with access to public repositories only and no extra
+permissions (read-only) is enough. Expected resources are one CPU core, less than 1 GB RAM, less than
 100 MB disk, and an internet connection. The run usually takes 5–30 minutes,
 subject to external API limits. Results can differ from the frozen snapshot
 because NVD and GitHub data change over time.
