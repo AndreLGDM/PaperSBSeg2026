@@ -1,6 +1,6 @@
 # Título do projeto: Supporting Upstream Vulnerability Triage in Fork-Based Development
 
-Evaluated version: tag `v1.0-sbseg2026`.
+Evaluated version: tag `v1.1-sbseg2026`.
 
 Replication package for the paper *Supporting Upstream Vulnerability Triage in
 Fork-Based Development: A Brazilian Government Experience*.
