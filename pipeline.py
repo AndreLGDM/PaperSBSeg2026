@@ -302,6 +302,14 @@ def start(nvdlib_token=None, github_token=None):
         logger.debug("Unable to run the pipeline, you must provide the NVD API and GitHub API access keys/tokens.")
 
 if __name__ == "__main__":
+    import argparse
+    parser = argparse.ArgumentParser(description="Collect upstream vulnerability data (five stages).")
+    parser.add_argument("--output-dir", default="./output",
+                        help="directory for the generated JSON files (default: ./output, "
+                             "which overwrites the frozen snapshot used in the paper)")
+    args = parser.parse_args()
+    os.makedirs(args.output_dir, exist_ok=True)
+    datalayer.OUTPUT_DIR = args.output_dir.rstrip("/")
     nvdlib_token = os.environ.get("NVD_API_KEY")
     github_token = os.environ.get("GITHUB_TOKEN")
     if nvdlib_token and github_token:

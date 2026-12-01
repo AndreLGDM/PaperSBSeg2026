@@ -44,8 +44,10 @@ def _compute_severity_cvss40(vector: str) -> str:
 def compute_severity_cvss(vector: str) -> str:
     """
     Auto-detect the CVSS version and return 
-    the overall CVSS severity.
+    the overall CVSS severity ("UNKNOWN" if the CVE has no CVSS vector).
     """
+    if not vector:
+        return "UNKNOWN"
     vector = vector.strip()
 
     if vector.startswith("CVSS:4.0/"):
@@ -138,6 +140,7 @@ def parse_github_fixing_commit_url(url:str=None):
 def _retrieve_primary_score(version, record):
     version_map = {"cvssMetricV2": "2.0", 
                    "cvssMetricV3": "3.0", 
+                   "cvssMetricV30": "3.0", 
                    "cvssMetricV31": "3.1", 
                    "cvssMetricV40": "4.0"}
     cvss_version = None
@@ -171,6 +174,10 @@ def process_cve(cve, extra):
         
         if metrics.get("cvssMetricV3"):
             cvss_version, cvss_score, cvss_vector = _retrieve_primary_score("cvssMetricV3", metrics)
+
+        # The NVD CVE API 2.0 names CVSS v3.0 metrics "cvssMetricV30".
+        if metrics.get("cvssMetricV30"):
+            cvss_version, cvss_score, cvss_vector = _retrieve_primary_score("cvssMetricV30", metrics)
         
         
         if metrics.get("cvssMetricV31"):

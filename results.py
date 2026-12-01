@@ -258,6 +258,12 @@ def rq3_answer():
     results_data["changes_max"] = dataset["changes"].max()
     results_data["changes_min"] = dataset["changes"].min()
 
+    for column in ("additions", "deletions"):
+        results_data[f"{column}_min"] = dataset[column].min()
+        results_data[f"{column}_median"] = dataset[column].median()
+        results_data[f"{column}_mean"] = dataset[column].mean()
+        results_data[f"{column}_max"] = dataset[column].max()
+
     text = """The table below details the fixing commits of CVEs affecting the MSG Android and iOS applications. 
     Overall, the mining process found {} fixed CVEs. The number of CVEs per project is: {}. The number of changed 
     files ranges from {} up to {}, with mean = {:.3f}, median = {:.3f}, and std = {:.3f}. The number of changes ranges from {} 
@@ -275,6 +281,12 @@ def rq3_answer():
                        results_data["changes_mean"],
                        results_data["changes_median"],
                        results_data["changes_std"])
+    text += ("Additions range from {} up to {} (median = {:.2f}, mean = {:.2f}); "
+             "deletions range from {} up to {} (median = {:.2f}, mean = {:.2f}).\n").format(
+        results_data["additions_min"], results_data["additions_max"],
+        results_data["additions_median"], results_data["additions_mean"],
+        results_data["deletions_min"], results_data["deletions_max"],
+        results_data["deletions_median"], results_data["deletions_mean"])
 
     dataset = dataset.sort_values(by=["github_repo", "cve_id"], ascending=True)
 

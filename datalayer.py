@@ -7,6 +7,10 @@ import json
 import pandas
 import xml.etree.ElementTree as ET
 
+# Directory of the generated JSON datasets. pipeline.py --output-dir changes it so
+# that a new collection does not overwrite the frozen snapshot used by the paper.
+OUTPUT_DIR = "./output"
+
 def load_target_projects():
     """Return the monitored upstream projects listed in input/target.json."""
     targets = []
@@ -17,69 +21,69 @@ def load_target_projects():
 def load_mined_cves():
     """Return the CVE identifiers per project obtained from NVD CPE queries (output/CVEs.json)."""
     mined_cves = []
-    with open("./output/CVEs.json", "r") as json_file:
+    with open(f"{OUTPUT_DIR}/CVEs.json", "r") as json_file:
         mined_cves = json.load(json_file)
     return mined_cves
 
 
 def save_mined_cves(mined_cves):
     """Write the CVE identifiers per project obtained from NVD to output/CVEs.json."""
-    with open("./output/CVEs.json", "w") as json_file:
+    with open(f"{OUTPUT_DIR}/CVEs.json", "w") as json_file:
         json.dump(mined_cves, json_file, indent=4)
 
 
 def load_mined_ghsas():
     """Return the GitHub Security Advisories per project (output/GHSAs.json)."""
     mined_ghsas = []
-    with open("./output/GHSAs.json", "r") as json_file:
+    with open(f"{OUTPUT_DIR}/GHSAs.json", "r") as json_file:
         mined_ghsas = json.load(json_file)
     return mined_ghsas
 
 
 def save_mined_ghsas(mined_ghsas):
     """Write the GitHub Security Advisories per project to output/GHSAs.json."""
-    with open("./output/GHSAs.json", "w") as json_file:
+    with open(f"{OUTPUT_DIR}/GHSAs.json", "w") as json_file:
         json.dump(mined_ghsas, json_file, indent=4)
 
 
 def load_updated_cves():
     """Return the merged NVD + GitHub Advisory CVE identifiers (output/CVEs_UP.json)."""
     updated_cves = []
-    with open("./output/CVEs_UP.json", "r") as json_file:
+    with open(f"{OUTPUT_DIR}/CVEs_UP.json", "r") as json_file:
         updated_cves = json.load(json_file)
     return updated_cves
 
 
 def save_updated_cves(updated_cves):
     """Write the merged NVD + GitHub Advisory CVE identifiers to output/CVEs_UP.json."""
-    with open("./output/CVEs_UP.json", "w") as json_file:
+    with open(f"{OUTPUT_DIR}/CVEs_UP.json", "w") as json_file:
         json.dump(updated_cves, json_file, indent=4)
 
 def load_detailed_cves():
     """Return the enriched CVE records used by RQ1 and RQ2 (output/CVEs_DT.json)."""
     detailed_cves = []
-    with open("./output/CVEs_DT.json", "r") as json_file:
+    with open(f"{OUTPUT_DIR}/CVEs_DT.json", "r") as json_file:
         detailed_cves = json.load(json_file)
     return detailed_cves
 
 
 def save_detailed_cves(detailed_cves):
     """Write the enriched CVE records to output/CVEs_DT.json."""
-    with open("./output/CVEs_DT.json", "w") as json_file:
+    with open(f"{OUTPUT_DIR}/CVEs_DT.json", "w") as json_file:
         json.dump(detailed_cves, json_file, indent=4)
 
 
 def load_cves_fixes():
     """Return the fixing-commit metadata used by RQ3 (output/CVE_Fixes.json)."""
     mined_fixes = []
-    with open("./output/CVE_Fixes.json", "r") as json_file:
+    with open(f"{OUTPUT_DIR}/CVE_Fixes.json", "r") as json_file:
         mined_fixes = json.load(json_file)
     return mined_fixes
 
 
 def save_cves_fixes(mined_fixes):
     """Write the fixing-commit metadata to output/CVE_Fixes.json."""
-    with open("./output/CVE_Fixes.json", "w") as json_file:
+    with open(f"{OUTPUT_DIR}/CVE_Fixes.json", "w") as json_file:
         json.dump(mined_fixes, json_file, indent=4) 
 
         

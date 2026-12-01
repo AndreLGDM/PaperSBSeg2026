@@ -44,6 +44,9 @@ EXPECTED = {
          r"files ranges from 1 up to 44, with mean = 6\.700, median = 2\.000"),
         ("changes 2..2595, mean 313.000, median 48.500",
          r"from 2\s+up to 2595, with mean = 313\.000, median = 48\.500"),
+        ("additions mean 286.15, deletions mean 26.85 (Table 4)",
+         r"Additions range from 1 up to 2396 \(median = 32\.00, mean = 286\.15\); "
+         r"deletions range from 0 up to 199 \(median = 3\.50, mean = 26\.85\)"),
     ],
 }
 ANSWERS = {1: results.rq1_answer, 2: results.rq2_answer, 3: results.rq3_answer}
@@ -58,6 +61,13 @@ def check(claim):
         ok = re.search(pattern, text) is not None
         failures += not ok
         print(f"  [{'PASS' if ok else 'FAIL'}] {label}")
+    if claim == 1:
+        statuses = [line.split("|")[4].strip() for line in table.splitlines()
+                    if line.startswith("| [CVE-")]
+        counts = {k: statuses.count(k) for k in ("Deferred", "Modified", "Analyzed")}
+        ok = counts == {"Deferred": 27, "Modified": 14, "Analyzed": 10}
+        failures += not ok
+        print(f"  [{'PASS' if ok else 'FAIL'}] NVD status 27 Deferred / 14 Modified / 10 Analyzed (found {counts})")
     if claim == 3:
         rows = sum(1 for line in table.splitlines()
                    if line.startswith("| ") and "/commit/" in line)

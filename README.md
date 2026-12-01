@@ -1,5 +1,7 @@
 # Título do projeto: Supporting Upstream Vulnerability Triage in Fork-Based Development
 
+Evaluated version: tag `v1.0-sbseg2026`.
+
 Replication package for the paper *Supporting Upstream Vulnerability Triage in
 Fork-Based Development: A Brazilian Government Experience*.
 
@@ -32,6 +34,11 @@ Repository organization:
 - `util.py`: processes CVE, CVSS, CWE, and GitHub commit data.
 - `results.py`: computes the results for RQ1, RQ2, and RQ3.
 - `results.ipynb`: notebook interface for inspecting the results.
+- `tests/`: pytest unit tests for `util.py` and an end-to-end claims test.
+- `requirements.lock`: exact versions used to validate the artifact.
+- `requirements-dev.txt` / `requirements-notebook.txt`: optional pytest and
+  Jupyter dependencies.
+- `output/SNAPSHOT.md`: provenance of the frozen datasets.
 - `scripts/verify_claims.py`: automatically checks every number of Claims #1–#3
   against the values reported in the paper (PASS/FAIL).
 - `input/target.json`: monitored repositories, CPE products, platforms, and
@@ -66,7 +73,9 @@ Reference/minimum environment:
 - no GPU, Docker, or administrator (sudo) privileges.
 
 Tested environment: Ubuntu 24.04 (x86_64), CPython 3.13, pandas 2.3.3,
-numpy 2.5.5, requests 2.34.2, cvss 3.6, tabulate 0.10.0.
+numpy 2.5.5, requests 2.34.2, cvss 3.6, tabulate 0.10.0 (full list in
+`requirements.lock`; install it with `python -m pip install -r requirements.lock`
+for an exact environment).
 
 All commands below must be executed from the directory containing this README.
 The minimum test normally finishes in less than 5 seconds. Analysis of the
@@ -134,6 +143,10 @@ source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
+
+Optional: `python -m pip install -r requirements-dev.txt && python -m pytest -q`
+runs the unit tests (7 tests, about 1 second). To open `results.ipynb`, install
+`requirements-notebook.txt` and run `jupyter notebook results.ipynb`.
 
 On Windows PowerShell, activate the environment with
 `.venv\Scripts\Activate.ps1`. Installation is complete when the last command
@@ -229,7 +242,8 @@ Configuration files: none need to be changed; no flags are required.
 Claim: fixing-commit metadata was identified for 16 of the 51 CVEs, represented
 by 20 fixing-commit entries. Changed files range from 1 to 44 (mean 6.70,
 median 2.00), and total changes range from 2 to 2,595 (mean 313.00, median
-48.50).
+48.50). Additions range from 1 to 2,396 (mean 286.15, median 32.00) and
+deletions from 0 to 199 (mean 26.85, median 3.50), as in Table 4.
 
 Command:
 
@@ -244,6 +258,15 @@ must reproduce the fixing-commit counts and descriptive statistics above.
 Automatic check: `python scripts/verify_claims.py 3` (all lines `PASS`).
 Configuration files: none need to be changed; no flags are required.
 
+## Notes on other results in the paper
+
+- The CWE table in the paper (Table 3) is the table printed by Claim #2.
+- The triage-state counts discussed in the paper (27 deferred, 14 requiring
+  adjustment, 10 already analyzed) correspond to the NVD `Status` column printed
+  by Claim #1 (`Deferred` 27, `Modified` 14, `Analyzed` 10) and are checked by
+  `scripts/verify_claims.py 1`. The AppSec team's decisions built on top of
+  these states are an organizational process and are not part of the artifact.
+
 ## Full Data Recollection (optional, not a claim)
 
 This optional procedure overwrites the committed datasets. Export the two
@@ -252,7 +275,7 @@ credentials without printing them and start the pipeline:
 ```bash
 export NVD_API_KEY='replace-with-your-key'
 export GITHUB_TOKEN='replace-with-your-token'
-python pipeline.py
+python pipeline.py --output-dir output-new
 unset NVD_API_KEY GITHUB_TOKEN
 ```
 
@@ -265,7 +288,8 @@ The five stages are:
 5. retrieve statistics for GitHub fixing commits referenced by the CVEs.
 
 Progress is written to `pipeline.log`; generated data is written under
-`output/`. Expected resources are one CPU core, less than 1 GB RAM, less than
+the directory given by `--output-dir` (default `output/`, which overwrites the
+frozen snapshot described in `output/SNAPSHOT.md`). Expected resources are one CPU core, less than 1 GB RAM, less than
 100 MB disk, and an internet connection. The run usually takes 5–30 minutes,
 subject to external API limits. Results can differ from the frozen snapshot
 because NVD and GitHub data change over time.
