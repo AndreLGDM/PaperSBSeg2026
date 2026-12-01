@@ -1,9 +1,9 @@
-# Supporting Upstream Vulnerability Triage in Fork-Based Development
+# Título do projeto: Supporting Upstream Vulnerability Triage in Fork-Based Development
 
 Replication package for the paper *Supporting Upstream Vulnerability Triage in
 Fork-Based Development: A Brazilian Government Experience*.
 
-## Paper Abstract
+## Resumo do artigo (Paper Abstract)
 
 The paper reports a Brazilian government experience with monitoring upstream
 vulnerabilities in a secure mobile communication application derived from the
@@ -18,7 +18,7 @@ The artifact contains the collection pipeline, the input configuration, the
 datasets used in the paper, and the analysis code needed to reproduce the main
 results for RQ1, RQ2, and RQ3.
 
-# README Structure
+# Estrutura do readme.md (README Structure)
 
 This README first identifies the requested artifact badges and execution
 environment. It then documents dependencies, security considerations,
@@ -32,6 +32,8 @@ Repository organization:
 - `util.py`: processes CVE, CVSS, CWE, and GitHub commit data.
 - `results.py`: computes the results for RQ1, RQ2, and RQ3.
 - `results.ipynb`: notebook interface for inspecting the results.
+- `scripts/verify_claims.py`: automatically checks every number of Claims #1–#3
+  against the values reported in the paper (PASS/FAIL).
 - `input/target.json`: monitored repositories, CPE products, platforms, and
   versions.
 - `output/CVEs.json`: CVEs obtained from NVD CPE queries.
@@ -43,13 +45,13 @@ Repository organization:
 - `requirements.txt`: Python dependencies.
 - `LICENSE`: Apache License 2.0.
 
-# Badges Considered
+# Selos Considerados (Badges Considered)
 
 The requested badges are **Available Artifacts (SeloD)**, **Functional Artifacts
 (SeloF)**, **Sustainable Artifacts (SeloS)**, and **Reproducible Experiments
 (SeloR)**.
 
-# Basic Information
+# Informações básicas (Basic Information)
 
 The artifact is a command-line Python project. It does not build or execute the
 monitored upstream applications and does not require Android or iOS toolchains.
@@ -60,7 +62,11 @@ Reference/minimum environment:
 - Linux or macOS with a POSIX-compatible shell; Windows users can use WSL;
 - one CPU core, 1 GB of available RAM, and 100 MB of available disk space;
 - internet access only when rebuilding the datasets with `pipeline.py`;
-- no internet access when reproducing the analyses from the included datasets.
+- no internet access when reproducing the analyses from the included datasets;
+- no GPU, Docker, or administrator (sudo) privileges.
+
+Tested environment: Ubuntu 24.04 (x86_64), CPython 3.13, pandas 2.3.3,
+numpy 2.5.5, requests 2.34.2, cvss 3.6, tabulate 0.10.0.
 
 All commands below must be executed from the directory containing this README.
 The minimum test normally finishes in less than 5 seconds. Analysis of the
@@ -68,7 +74,7 @@ included datasets normally finishes in less than 1 minute. Rebuilding all data
 usually takes approximately 5–30 minutes, but API rate limits and network
 conditions can make it take longer.
 
-# Dependencies
+# Dependências (Dependencies)
 
 Python dependencies and their supported version ranges are recorded in
 `requirements.txt`:
@@ -93,7 +99,7 @@ authorized to read the relevant security-advisory and commit endpoints. Obtain
 them from the NVD and GitHub account interfaces. No private key or reviewer
 credential is included in this repository.
 
-# Security Concerns
+# Preocupações com segurança (Security Concerns)
 
 The analysis-only procedure reads local JSON, CSV, and XML files and does not
 execute code from the monitored repositories. The full pipeline makes HTTPS
@@ -115,7 +121,7 @@ does not exploit vulnerabilities, scan third-party systems, or execute fixing
 commits. Network requests are limited to the configured public upstream
 projects and the NVD/GitHub APIs.
 
-# Installation
+# Instalação (Installation)
 
 1. Download the repository archive from the artifact page and extract it, or
    clone the repository using the URL displayed by the hosting service.
@@ -133,7 +139,7 @@ On Windows PowerShell, activate the environment with
 `.venv\Scripts\Activate.ps1`. Installation is complete when the last command
 finishes without an error.
 
-# Minimum Test
+# Teste mínimo (Minimum Test)
 
 The following offline test validates the Python sources and confirms that the
 committed datasets needed by the experiments are readable and have the expected
@@ -153,7 +159,7 @@ TEST OK: {'CVEs_DT.json': 51, 'CVE_Fixes.json': 16}
 This test requires less than 100 MB of disk, less than 1 GB of RAM, and no
 network connection or credentials.
 
-# Experiments
+# Experimentos (Experiments)
 
 There are two reproduction levels:
 
@@ -168,7 +174,17 @@ The target projects and versions are defined in `input/target.json`. Do not edit
 that file when reproducing the paper snapshot. Run each command from this
 directory with the virtual environment activated.
 
-## Claim #1 — Vulnerability Characteristics (RQ1)
+To check all three claims at once, run:
+
+```bash
+python scripts/verify_claims.py
+```
+
+It prints `PASS` for each value reported in the paper and finishes with
+`ALL CLAIMS REPRODUCED` (exit status 0) in a few seconds. Pass `1`, `2`, or `3`
+to check a single claim.
+
+## Reivindicação #1 — Vulnerability Characteristics (RQ1)
 
 Claim: the workflow identified 51 CVEs. Their severity distribution is 8 Low,
 31 Medium, 10 High, and 2 Critical; their CVSS scores range from 1.3 to 9.8,
@@ -185,7 +201,10 @@ resources: one CPU core and less than 1 GB RAM. The printed summary must report
 51 CVEs and the statistics above; the table lists each CVE and its project,
 status, severity, score, and CWE identifiers.
 
-## Claim #2 — Weakness Categories (RQ2)
+Automatic check: `python scripts/verify_claims.py 1` (all lines `PASS`).
+Configuration files: none need to be changed; no flags are required.
+
+## Reivindicação #2 — Weakness Categories (RQ2)
 
 Claim: the workflow identified 44 distinct CWE categories. Eight occur in the
 2025 CWE Top 25 and ten in the 2024 list; three occur in the CWE Top 10 KEV in
@@ -202,7 +221,10 @@ time: less than 1 minute. Expected resources: one CPU core and less than 1 GB
 RAM. The printed summary must report 44 CWEs and the Top 25/Top 10 KEV counts
 above; the table maps each CWE to projects and CVEs.
 
-## Claim #3 — Fixing-Commit Characteristics (RQ3)
+Automatic check: `python scripts/verify_claims.py 2` (all lines `PASS`).
+Configuration files: none need to be changed; no flags are required.
+
+## Reivindicação #3 — Fixing-Commit Characteristics (RQ3)
 
 Claim: fixing-commit metadata was identified for 16 of the 51 CVEs, represented
 by 20 fixing-commit entries. Changed files range from 1 to 44 (mean 6.70,
@@ -219,7 +241,10 @@ Input: `output/CVE_Fixes.json`. Expected time: less than 1 minute. Expected
 resources: one CPU core and less than 1 GB RAM. The output summary and table
 must reproduce the fixing-commit counts and descriptive statistics above.
 
-## Full Data Recollection
+Automatic check: `python scripts/verify_claims.py 3` (all lines `PASS`).
+Configuration files: none need to be changed; no flags are required.
+
+## Full Data Recollection (optional, not a claim)
 
 This optional procedure overwrites the committed datasets. Export the two
 credentials without printing them and start the pipeline:

@@ -1,3 +1,8 @@
+"""Computes the paper results for RQ1, RQ2 and RQ3 from the committed datasets.
+
+Each ``rqN_answer()`` returns ``(text, table)``: a textual summary with the
+statistics reported in the paper and a Markdown table. Runs offline.
+"""
 import datalayer
 import pandas
 import util
@@ -5,6 +10,7 @@ import xml.etree.ElementTree as ET
 
 # RQ1. What are the characteristics of CVEs affecting the upstream projects?
 def rq1_answer():
+    """RQ1: severity distribution, per-project counts and CVSS statistics of the CVEs (output/CVEs_DT.json)."""
     cves_dataset = datalayer.load_detailed_cves()
 
     dataset = datalayer.to_data_frame(cves_dataset)
@@ -72,6 +78,7 @@ def rq1_answer():
 
 
 def rq2_answer():
+    """RQ2: distinct CWEs linked to the CVEs and their presence in CWE Top 25 / Top 10 KEV (2024, 2025)."""
     cves_dataset = datalayer.load_detailed_cves()
     dataset = datalayer.to_data_frame(cves_dataset)
 
@@ -177,11 +184,11 @@ def rq2_answer():
                                               "projects":"Upstream Projects",
                                               "cve_list": "CVE List"})
 
-    text = """The table below details the CWEs linked to the CVEs affecting the MSX Android and iOS 
+    text = """The table below details the CWEs linked to the CVEs affecting the MSG Android and iOS 
     applications. Overall, the mining process found {} CWEs, where {} are listed in CWE TOP 25 (2025), 
     {} are listed in CWE TOP 25 (2024), {} are listed in CWE TOP 10 KEV (2025), {} are listed in CWE 
     TOP 10 KEV (2024), {} are in both in 2025, and {} are in both in 2024. The CWEs in both TOPs are: 
-    2025: {}; and 2024: {}. The TOP 20% of weaknesses (CWEs) most linked with CVEs affecting the MSX 
+    2025: {}; and 2024: {}. The TOP 20% of weaknesses (CWEs) most linked with CVEs affecting the MSG 
     applications are: {}.
     """
      
@@ -201,6 +208,7 @@ def rq2_answer():
 
 
 def rq3_answer():
+    """RQ3: size statistics of the fixing commits referenced by the CVEs (output/CVE_Fixes.json)."""
     dataset = datalayer.load_cves_fixes()
     
     dataset = datalayer.to_data_frame(dataset)

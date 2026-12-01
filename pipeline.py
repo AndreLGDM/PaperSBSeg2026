@@ -1,3 +1,9 @@
+"""Five-stage data-collection workflow described in the paper.
+
+Run ``python pipeline.py`` with NVD_API_KEY and GITHUB_TOKEN set. Each stage
+writes a JSON file under output/ and logs progress to pipeline.log.
+This overwrites the frozen snapshot used to reproduce the paper results.
+"""
 import datalayer, util
 import time
 import logging
@@ -18,6 +24,7 @@ logger = logging.getLogger(__name__)
 #########################################
 
 def mine_cves(nvdlib_token=None):
+    """Stage 1: query the NVD CVE API 2.0 with each CPE version in input/target.json and save the CVE IDs per project."""
     headers = {"apiKey": nvdlib_token}
     mined_cves = []
     targets = datalayer.load_target_projects()
@@ -58,6 +65,7 @@ def mine_cves(nvdlib_token=None):
 #######################################################
 
 def mine_ghsas(github_token=None) -> None:
+    """Stage 2: list the GitHub Security Advisories of each target repository and save their GHSA/CVE IDs."""
     mined_ghsas = []
     targets = datalayer.load_target_projects()
     headers = {
@@ -100,6 +108,7 @@ def mine_ghsas(github_token=None) -> None:
 #################################################
 
 def update_cves():
+    """Stage 3: merge the CVE IDs found via NVD with those linked to GitHub advisories (output/CVEs_UP.json)."""
 
     cves = datalayer.load_mined_cves()
     cves_map = {}
@@ -150,6 +159,7 @@ def update_cves():
 ################################
      
 def mine_cves_details(nvdlib_token=None):
+    """Stage 4: fetch each CVE from NVD and enrich it with CVSS, severity, CWE and reference URLs."""
     headers = {"apiKey": nvdlib_token}
     mined_cves = []
     cves = datalayer.load_updated_cves()
@@ -187,6 +197,7 @@ def mine_cves_details(nvdlib_token=None):
 ###############################################################################
 
 def retrieve_fixing_commit_info(github_token=None, url:str=None):
+    """Return file/addition/deletion/change counts for the GitHub commit at ``url``, or None on HTTP error."""
     owner, repo, sha = util.parse_github_fixing_commit_url(url)
     headers = {
         "Accept": "application/vnd.github+json",
@@ -216,6 +227,7 @@ def retrieve_fixing_commit_info(github_token=None, url:str=None):
     return None
 
 def mine_cves_fixing_commits(github_token=None) -> None:
+    """Stage 5: collect statistics for every GitHub fixing commit referenced by the enriched CVEs."""
     cve_fixes = []
     records = datalayer.load_detailed_cves()
 
@@ -259,6 +271,7 @@ def mine_cves_fixing_commits(github_token=None) -> None:
     datalayer.save_cves_fixes(cve_fixes)
 
 def start(nvdlib_token=None, github_token=None):
+    """Run the five stages in order; requires both the NVD API key and the GitHub token."""
     if nvdlib_token is not None and github_token is not None:
         logger.debug("\n=====================================================================================")
         logger.debug("\n[Step-1 Start] Mining CVEs from NVD Database")

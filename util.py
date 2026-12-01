@@ -1,8 +1,11 @@
+"""Helpers to process CVE, CVSS, CWE and GitHub commit data.
+"""
 from cvss import CVSS2, CVSS3, CVSS4
 from urllib.parse import urlparse
 import re
 
 def get_cves_ids(cves):
+    """Return the unique CVE IDs contained in an NVD API ``vulnerabilities`` list."""
     cve_ids = []
     for cve in cves:
         cve_id = cve.get("cve", {}).get("id")
