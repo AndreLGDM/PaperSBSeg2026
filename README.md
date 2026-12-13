@@ -1,6 +1,8 @@
 # Título do projeto: Supporting Upstream Vulnerability Triage in Fork-Based Development
 
-Evaluated version: tag `v1.1-sbseg2026`.
+Evaluated version: the latest version published in the CTA (v1.2-sbseg2026,
+on branch `main`); earlier versions are tagged `v1.0-sbseg2026` and
+`v1.1-sbseg2026`.
 
 Replication package for the paper *Supporting Upstream Vulnerability Triage in
 Fork-Based Development: A Brazilian Government Experience*.
@@ -172,10 +174,9 @@ versions used to validate the artifact. Installing only `requirements.txt` may
 pick newer patch releases (for example, `idna` 3.21 instead of 3.20), which do
 not change the results; use `requirements.lock` for an identical environment.
 
-Continuous integration: `.github/workflows/ci.yml` runs the minimum test, the
-unit tests and `scripts/verify_claims.py` on Ubuntu, macOS and Windows with
-Python 3.10 and 3.13 at every push; the logs of each run are available in the
-repository's Actions tab and serve as reference outputs.
+Reference output: `scripts/verify_claims.py` prints one `PASS` line per
+checked value and ends with `ALL CLAIMS REPRODUCED`; `reproduce.sh` and
+`reproduce.ps1` save that output to `results/verify.txt`.
 
 # Teste mínimo (Minimum Test)
 
