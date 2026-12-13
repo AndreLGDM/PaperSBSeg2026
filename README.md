@@ -29,16 +29,19 @@ claims in the paper.
 
 Repository organization:
 
-- `pipeline.py`: executes the five-stage data-collection workflow.
+- `pipeline.py`: executes steps 1–5 of the six-step workflow of the paper
+  (Figure 1), i.e., the data collection.
 - `datalayer.py`: reads and writes input, output, and CWE resource files.
 - `util.py`: processes CVE, CVSS, CWE, and GitHub commit data.
-- `results.py`: computes the results for RQ1, RQ2, and RQ3.
+- `results.py`: step 6 of the workflow ("generate results"); computes the
+  results for RQ1, RQ2, and RQ3.
 - `results.ipynb`: notebook interface for inspecting the results.
 - `tests/`: pytest unit tests for `util.py` and an end-to-end claims test.
 - `requirements.lock`: exact versions used to validate the artifact.
 - `requirements-dev.txt` / `requirements-notebook.txt`: optional pytest and
   Jupyter dependencies.
 - `output/SNAPSHOT.md`: provenance of the frozen datasets.
+- `reproduce.ps1`: the same one-command reproduction for Windows PowerShell.
 - `reproduce.sh`: one command that installs the exact environment, runs the
   minimum test, the unit tests and the claim verifier, and saves the output to
   `results/verify.txt`.
@@ -70,7 +73,8 @@ monitored upstream applications and does not require Android or iOS toolchains.
 Reference/minimum environment:
 
 - CPython 3.10 or newer;
-- Linux or macOS with a POSIX-compatible shell; Windows users can use WSL;
+- Linux, macOS or Windows (Python 3.10+); Linux/macOS use `reproduce.sh`,
+  Windows uses `reproduce.ps1` (PowerShell) or WSL;
 - one CPU core, 1 GB of available RAM, and 100 MB of available disk space;
 - internet access only when rebuilding the datasets with `pipeline.py`;
 - no internet access when reproducing the analyses from the included datasets;
@@ -116,9 +120,9 @@ credential is included in this repository.
 
 The analysis-only procedure reads local JSON, CSV, and XML files and does not
 execute code from the monitored repositories. The full pipeline makes HTTPS
-requests to NVD and GitHub and overwrites the JSON files under `output/`.
-Preserve a copy of those files before a new collection if the original snapshot
-is required.
+requests to NVD and GitHub and, by default, writes the new JSON files under
+`output-new/`, so the committed snapshot under `output/` is not modified. Only
+`python pipeline.py --output-dir output` replaces the snapshot.
 
 Treat `NVD_API_KEY` and `GITHUB_TOKEN` as secrets:
 
@@ -152,9 +156,26 @@ Optional: `python -m pip install -r requirements-dev.txt && python -m pytest -q`
 runs the unit tests (7 tests, about 1 second). To open `results.ipynb`, install
 `requirements-notebook.txt` and run `jupyter notebook results.ipynb`.
 
-On Windows PowerShell, activate the environment with
-`.venv\Scripts\Activate.ps1`. Installation is complete when the last command
-finishes without an error.
+On Windows (PowerShell, no WSL needed), the whole reproduction runs with:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File reproduce.ps1
+```
+
+It does the same as `reproduce.sh` (creates `.venv`, installs
+`requirements.lock`, runs the minimum test, the unit tests and the claim
+verifier, and saves the output to `results\verify.txt`). Installation is
+complete when the last command finishes without an error.
+
+`requirements.txt` gives compatible ranges and `requirements.lock` the exact
+versions used to validate the artifact. Installing only `requirements.txt` may
+pick newer patch releases (for example, `idna` 3.21 instead of 3.20), which do
+not change the results; use `requirements.lock` for an identical environment.
+
+Continuous integration: `.github/workflows/ci.yml` runs the minimum test, the
+unit tests and `scripts/verify_claims.py` on Ubuntu, macOS and Windows with
+Python 3.10 and 3.13 at every push; the logs of each run are available in the
+repository's Actions tab and serve as reference outputs.
 
 # Teste mínimo (Minimum Test)
 
@@ -288,8 +309,8 @@ Configuration files: none need to be changed; no flags are required.
 
 ## Full Data Recollection (optional, not a claim)
 
-This optional procedure overwrites the committed datasets. Export the two
-credentials without printing them and start the pipeline:
+This optional procedure collects a new dataset into `output-new/` (the
+committed snapshot in `output/` is kept). Export the two credentials without printing them and start the pipeline:
 
 ```bash
 export NVD_API_KEY='replace-with-your-key'
@@ -298,13 +319,16 @@ python pipeline.py            # writes to output-new/ (snapshot in output/ is ke
 unset NVD_API_KEY GITHUB_TOKEN
 ```
 
-The five stages are:
+The five collection steps (steps 1–5 of Figure 1 in the paper) are:
 
 1. query NVD using the CPE versions in `input/target.json`;
 2. query GitHub Security Advisories for each target;
 3. merge NVD and GitHub identifiers;
 4. enrich CVEs with CVSS, CWE, and reference data;
 5. retrieve statistics for GitHub fixing commits referenced by the CVEs.
+
+Step 6 of Figure 1 ("generate results") is `results.py`, exercised by Claims
+#1–#3.
 
 Progress is written to `pipeline.log`; generated data is written under
 the directory given by `--output-dir` (default `output-new/`, so the frozen

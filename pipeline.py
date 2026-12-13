@@ -1,8 +1,10 @@
-"""Five-stage data-collection workflow described in the paper.
+"""Steps 1-5 of the six-step workflow in the paper (Figure 1): data collection.
 
-Run ``python pipeline.py`` with NVD_API_KEY and GITHUB_TOKEN set. Each stage
-writes a JSON file under output/ and logs progress to pipeline.log.
-This overwrites the frozen snapshot used to reproduce the paper results.
+Step 6 ("generate results") is results.py. Run ``python pipeline.py`` with
+NVD_API_KEY and GITHUB_TOKEN set. Each step writes a JSON file under the
+directory given by --output-dir (default: output-new/, so the frozen snapshot in
+output/ used to reproduce the paper results is preserved) and logs progress to
+pipeline.log.
 """
 import datalayer, util
 import time
@@ -317,7 +319,7 @@ if __name__ == "__main__":
         import datetime, json
         started = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
         start(nvdlib_token, github_token)
-        with open(f"{datalayer.OUTPUT_DIR}/COLLECTION.json", "w") as meta:
+        with open(f"{datalayer.OUTPUT_DIR}/COLLECTION.json", "w", encoding="utf-8") as meta:
             json.dump({"collection_started_utc": started,
                        "collection_finished_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
                        "input": "input/target.json"}, meta, indent=4)
