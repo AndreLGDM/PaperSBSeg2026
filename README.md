@@ -74,7 +74,8 @@ monitored upstream applications and does not require Android or iOS toolchains.
 
 Reference/minimum environment:
 
-- CPython 3.10 or newer;
+- CPython 3.10 or newer with `requirements.txt`; the exact versions in
+  `requirements.lock` (numpy 2.5.5) need CPython 3.12 or newer;
 - Linux, macOS or Windows (Python 3.10+); Linux/macOS use `reproduce.sh`,
   Windows uses `reproduce.ps1` (PowerShell) or WSL;
 - one CPU core, 1 GB of available RAM, and 100 MB of available disk space;
@@ -82,10 +83,17 @@ Reference/minimum environment:
 - no internet access when reproducing the analyses from the included datasets;
 - no GPU, Docker, or administrator (sudo) privileges.
 
-Tested environment: Ubuntu 24.04 (x86_64), CPython 3.13, pandas 2.3.3,
-numpy 2.5.5, requests 2.34.2, cvss 3.6, tabulate 0.10.0 (full list in
-`requirements.lock`; install it with `python -m pip install -r requirements.lock`
-for an exact environment).
+Tested environments (offline reproduction, all claims reproduced):
+
+| OS | Python | How it was run |
+|---|---|---|
+| Ubuntu 24.04 (x86_64) | CPython 3.12 and 3.13 | `bash reproduce.sh` |
+| Windows 11 (x86_64), native, no WSL | CPython 3.14 | `reproduce.ps1` or the venv commands below |
+| GitHub Actions `ubuntu-latest` and `windows-latest` | CPython 3.12 and 3.13 (`requirements.lock`), 3.10 (`requirements.txt`) | `.github/workflows/ci.yml` on every push |
+
+Package versions: pandas 2.3.3, numpy 2.5.5, requests 2.34.2, cvss 3.6,
+tabulate 0.10.0 (full list in `requirements.lock`; install it with
+`python -m pip install -r requirements.lock` for an exact environment).
 
 All commands below must be executed from the directory containing this README.
 The minimum test normally finishes in less than 5 seconds. Analysis of the
@@ -176,7 +184,14 @@ not change the results; use `requirements.lock` for an identical environment.
 
 Reference output: `scripts/verify_claims.py` prints one `PASS` line per
 checked value and ends with `ALL CLAIMS REPRODUCED`; `reproduce.sh` and
-`reproduce.ps1` save that output to `results/verify.txt`.
+`reproduce.ps1` save that output to `results/verify.txt`. A complete reference
+log is committed in `docs/reference_verify.txt`, so a reviewer can compare it
+line by line (`diff results/verify.txt <(tail -n +4 docs/reference_verify.txt)`).
+
+Continuous integration: `.github/workflows/ci.yml` runs the minimum test,
+`pytest` and `scripts/verify_claims.py` on Linux and Windows for every push;
+each run keeps `results/verify.txt` as a downloadable artifact in the
+repository's Actions tab.
 
 # Teste mínimo (Minimum Test)
 
