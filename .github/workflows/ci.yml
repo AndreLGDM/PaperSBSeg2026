@@ -1,0 +1,45 @@
+name: reproduce-claims
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.12", "3.13"]
+        reqs: [requirements.lock]
+        include:
+          - os: ubuntu-latest
+            python: "3.10"
+            reqs: requirements.txt
+          - os: windows-latest
+            python: "3.10"
+            reqs: requirements.txt
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install exact versions
+        run: python -m pip install -r ${{ matrix.reqs }} -r requirements-dev.txt
+      - name: Minimum test
+        run: |
+          python -m py_compile pipeline.py datalayer.py util.py results.py
+          python -c "import json; from pathlib import Path; expected={'CVEs_DT.json': 51, 'CVE_Fixes.json': 16}; actual={name: len(json.loads((Path('output') / name).read_text())) for name in expected}; assert actual == expected, (actual, expected); print('TEST OK:', actual)"
+      - name: Unit tests
+        run: python -m pytest -q
+      - name: Claims
+        shell: bash
+        run: |
+          mkdir -p results
+          python scripts/verify_claims.py | tee results/verify.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verify-${{ matrix.os }}-py${{ matrix.python }}
+          path: results/verify.txt
